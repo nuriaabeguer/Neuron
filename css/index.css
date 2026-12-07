@@ -127,7 +127,14 @@ ul, ol {
     list-style: none;
 }
 
+button {
+    border: none;
+    background: none;
 
+    &:hover {
+        cursor: pointer;
+    }
+}
 
 
 /******************** COMPONENTS ********************/
@@ -316,7 +323,7 @@ label:not([for="acceptance"]) {
 
     z-index: 10;
 
-    &:target {
+    &.active {
         display: flex;
     }
 }
