@@ -11,3 +11,4 @@ TRIGGER_MENU.addEventListener('click', () => {
 CLOSE_MENU.addEventListener('click', () => {
     POPUP_MENU.classList.remove('active')
 })
+

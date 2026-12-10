@@ -8,7 +8,7 @@
     <link rel="stylesheet" href="css/index.css">
     <link rel="icon" href="media/favicon.svg" type="image/svg+xml">
     <link href="https://cdn.jsdelivr.net/npm/remixicon@4.9.1/fonts/remixicon.min.css" rel="stylesheet">
-
+    <script defer src="js/news.js"></script>
 </head>
 
 <body>
@@ -50,97 +50,8 @@
                     <a href="news.html" class="btn btn--dark">Go read all our posts <i
                             class="ri-arrow-right-up-line"></i></a>
                 </div>
-                <ul class="news__cards">
-                    <li class="news__card">
-                        <picture>
-                            <source srcset="media/News-1.avif" type="image/avif">
-                            <source srcset="media/News-1.webp" type="image/webp">
-                            <img class="img-radius" src="media/News-1.jpg" alt="">
-                        </picture>
-                        <h3 class="heading-h4">The Ultimate Guide to Digital Transformation for Small...</h3>
-                        <p>Embracing digital transformation is essential for small businesses seeking growth and resilience...</p>
-                        <a href="#" class="font-p">Read more</a>
-                    </li>
-                    <li class="news__card">
-                        <picture>
-                            <source srcset="media/News-2.avif" type="image/avif">
-                            <source srcset="media/News-2.webp" type="image/webp">
-                            <img class="img-radius" src="media/News-2.jpg" alt="">
-                        </picture>
-                        <h3 class="heading-h4">Why Cloud Solutions Are the Backbone of Modern Enterprises</h3>
-                        <p>Cloud technologies offer flexibility, security, and scalability for all types of organizations. Learn how cloud solutions...</p>
-                        <a href="#" class="font-p">Read more</a>
-                    </li>
-                    <li class="news__card">
-                        <picture>
-                            <source srcset="media/News-3.avif" type="image/avif">
-                            <source srcset="media/News-3.webp" type="image/webp">
-                            <img class="img-radius" src="media/News-3.jpg" alt="">
-                        </picture>
-                        <h3 class="heading-h4">Automate to Innovate: How Workflow Automation Boosts...</h3>
-                        <p>Implementing workflow automation helps eliminate repetitive tasks and human error. Explore key automation tools and...</p>
-                        <a href="#" class="font-p">Read more</a>
-                    </li>
-                    <li class="news__card">
-                        <picture>
-                            <source srcset="media/News-4.avif" type="image/avif">
-                            <source srcset="media/News-4.webp" type="image/webp">
-                            <img class="img-radius" src="media/News-4.jpg" alt="">
-                        </picture>
-                        <h3 class="heading-h4">Data-Driven Decisions: Leveraging Analytics in Your Company</h3>
-                        <p>Transform your business with data-driven insights that guide smarter decision-making. See how adopting analytics...</p>
-                        <a href="#" class="font-p">Read more</a>
-                    </li>
-                    <li class="news__card">
-                        <picture>
-                            <source srcset="media/News-5.avif" type="image/avif">
-                            <source srcset="media/News-5.webp" type="image/webp">
-                            <img class="img-radius" src="media/News-5.jpg" alt="">
-                        </picture>
-                        <h3 class="heading-h4">Cybersecurity Essentials Every Business Should Know</h3>
-                        <p>Protecting your digital assets is critical in a connected world. Uncover the most important cybersecurity practices...</p>
-                        <a href="#" class="font-p">Read more</a>
-                    </li>
-                    <li class="news__card">
-                        <picture>
-                            <source srcset="media/News-6.avif" type="image/avif">
-                            <source srcset="media/News-6.webp" type="image/webp">
-                            <img class="img-radius" src="media/News-6.jpg" alt="">
-                        </picture>
-                        <h3 class="heading-h4">Remote Work Revolution: Tools and Tips for Seamless...</h3>
-                        <p>Remote work is here to stay, and with the right tools, your team can thrive from anywhere.</p>
-                        <a href="#" class="font-p">Read more</a>
-                    </li>
-                    <li class="news__card">
-                        <picture>
-                            <source srcset="media/News-7.avif" type="image/avif">
-                            <source srcset="media/News-7.webp" type="image/webp">
-                            <img class="img-radius" src="media/News-7.jpg" alt="">
-                        </picture>
-                        <h3 class="heading-h4">From Paper to Pixel: Digitizing Your Business Processes</h3>
-                        <p>Transitioning from manual to digital processes reduces errors and accelerates workflows. </p>
-                        <a href="#" class="font-p">Read more</a>
-                    </li>
-                    <li class="news__card">
-                        <picture>
-                            <source srcset="media/News-8.avif" type="image/avif">
-                            <source srcset="media/News-8.webp" type="image/webp">
-                            <img class="img-radius" src="media/News-8.jpg" alt="">
-                        </picture>
-                        <h3 class="heading-h4">Customer Experience in the Digital Age: Best Practices to Stand Out</h3>
-                        <p>Digital tools allow you to personalize and enhance customer interactions. Learn how to deliver outstanding...</p>
-                        <a href="#" class="font-p">Read more</a>
-                    </li>
-                    <li class="news__card">
-                        <picture>
-                            <source srcset="media/News-9.avif" type="image/avif">
-                            <source srcset="media/News-9.webp" type="image/webp">
-                            <img class="img-radius" src="media/News-9.jpg" alt="">
-                        </picture>
-                        <h3 class="heading-h4">Overcoming the Challenges of Digital Adoption in Traditional...</h3>
-                        <p>Adopting new technologies can be daunting for established industries. Explore practical solutions for managing resistance...</p>
-                        <a href="#" class="font-p">Read more</a>
-                    </li>
+                <ul id="posts-grid" class="news__cards">
+                    <!-- Aqui se van a generar los posts -->
                 </ul>
             </div>
         </section>
